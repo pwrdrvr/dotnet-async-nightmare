@@ -42,7 +42,8 @@ function generateChartsHtml(data) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>.NET Async Thread Pool Performance</title>
+  <title>.NET 8 Async Thread Pool Tuning: Throughput per CPU Core</title>
+  <meta name="description" content="Benchmarks of .NET 8 thread pool settings: how worker thread limits and semaphore spinning change request throughput and requests served per CPU core.">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     body {
